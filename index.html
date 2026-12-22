@@ -27,13 +27,56 @@
         /*top navigator*/
         nav {
             position: fixed;
-            top: 0;
-            width: 100%;
-            background: lightblue;
-            backdrop-filter: blur(6px);
-            box-shadow: 0 1px 6px cyan;
+            top: 1rem;
+            left: 1rem;
             z-index: 10;
         }
+
+        .menu-toggle {
+            background: lightblue;
+            border: none;
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            box-shadow: 0 1px 6px cyan;
+            color: blue;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        
+        .menu-toggle:hover {
+            color: red;
+        }
+
+        .dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            margin: 0.5rem 0 0;
+            padding: 0.5rem 0;
+            min-width: 160px;
+            list-style: none;
+            background: lightblue;
+            border-radius: 8px;
+            box-shadow: 0 1px 6px cyan;
+        }
+
+        nav.open .dropdown {
+            display: block;
+        }
+
+        .dropdown a {
+            display: block;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            color: blue;
+            font-weight: 600;
+        }
+
+
+
+        
 
         nav ul {
             display: flex;
@@ -60,7 +103,7 @@
             min-height: 100vh;
             /*full viewport height vs if it was 50vh it would be half */
             display: flex;
-            flex-direction: coloumn;
+            flex-direction: column;
             justify-content: center;
             padding: 6rem 10%;
             box-sizing: border-box; 
@@ -70,7 +113,7 @@
         .reveal {
             opacity: 0;
             transform: translateY(40px);
-            transition: opacity 0.8s ease, trasnform 0.8s ease;
+            transition: opacity 0.8s ease, transform 0.8s ease;
         }
 
         /* Visibile state, added by java*/
@@ -111,7 +154,7 @@
         }
 
         /* Respect users who turn off motion in their sys settings */
-        @media (perfers-reduced-motion: reduce) {
+        @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             .reveal {
                 opacity: 1;
@@ -177,8 +220,8 @@
         // wactch every element w the .reveal class
         const revealElements = document.querySelectorAll('.reveal');
 
-        const observer = new IntersectionObsever((entries) => {
-            entries.foreach((entry) => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('visible');
                     // Stop watching once it has appeared, stays visible
