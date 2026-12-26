@@ -3,24 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--makes the page fit mobile screen sizes and sets the intial zoom level-->
-    
-    <!--UTF-8 tells the browser how to decode char in html file, ensures symbols and text dispalyed properly-->
     <title>Jada Duong | My Portfolio</title>
-
-    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
-    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pinyon-script/index.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="menu.css">
     <link rel="stylesheet" href="fog.css">
 </head>
 <body>
-    <canvas id="fog" role="button" tabindex="0" aria-label="Clear the fog" hidden></canvas>
-    <p id="hint" hidden> Click anywhere to clear the mirror</p>
 
-    <!--menu-->
+    <!-- Fog layer -->
+    <canvas id="fog" role="button" tabindex="0" aria-label="Clear the fog" hidden></canvas>
+    <p id="hint" hidden>Swipe to wipe the mirror</p>
+
+    <!-- Menu -->
     <nav id="site-nav">
-        <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu v</button>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu ▾</button>
         <ul class="dropdown" id="menu">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -29,7 +26,7 @@
         </ul>
     </nav>
 
-   <!-- mirror for home -->
+    <!-- Mirror -->
     <section id="home" class="mirror">
         <h1>
             <span class="intro">Hi my name is,</span>
@@ -40,7 +37,7 @@
     <section id="about">
         <h2 class="reveal">About Me</h2>
         <p class="reveal reveal-delay-1">
-            I am a second year systems and computing engineer at the univserity of guelph. i am orignally from toronto.
+            I am a second-year Systems and Computing Engineering student at the University of Guelph. I am originally from Toronto.
         </p>
     </section>
 
@@ -48,15 +45,15 @@
         <h2 class="reveal">Projects</h2>
         <div class="card-grid">
             <div class="card reveal reveal-delay-1">
-                <h3>Prohect One</h3>
+                <h3>Project One</h3>
                 <p>Short description of what it does and what you learned.</p>
             </div>
             <div class="card reveal reveal-delay-2">
-                <h3>Prohect Two</h3>
+                <h3>Project Two</h3>
                 <p>Short description of what it does and what you learned.</p>
             </div>
             <div class="card reveal reveal-delay-3">
-                <h3>Prohect Three</h3>
+                <h3>Project Three</h3>
                 <p>Short description of what it does and what you learned.</p>
             </div>
         </div>
@@ -67,7 +64,6 @@
         <p class="reveal reveal-delay-1">Email: jadaduong7@gmail.com</p>
     </section>
 
-
     <footer>
         <p>&copy; 2026 Jada Duong</p>
     </footer>
@@ -77,4 +73,3 @@
     <script src="reveal.js"></script>
 </body>
 </html>
-</DOCTYPE>

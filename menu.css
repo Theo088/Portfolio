@@ -1,0 +1,46 @@
+nav {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 10;
+}
+
+.menu-toggle {
+    background: lightblue;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px lightgrey;
+    color: grey;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.menu-toggle:hover {color: darkblue;}
+
+.dropdown{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin: 0.5rem 0 0;
+    padding: 0.5rem 0;
+    min-width: 160px;
+    list-style: none;
+    background: lightblue;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px cyan;
+}
+
+nav.open .dropdown {display: block;}
+
+.dropdown a{
+    display: block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: blue;
+    font-weight: 600;
+}
+
+.dropdown a:hover{color: darkblue;}

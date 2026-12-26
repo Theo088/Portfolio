@@ -1,0 +1,62 @@
+html {scroll-behavior: smooth; }
+
+body {
+  margin: 0;  
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: grey;
+  background: white;
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6rem 10%;
+  box-sizing: border-box;
+}
+
+/*scroll reveal*/
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {opacity: 1; transform: translateY(0);}
+.reveal-delay-1 {transition-delay: 0.15s; }
+.reveal-delay-2 {transition-delay: 0.3s; }
+.reveal-delay-3 {transition-delay: 0.45s; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background:lightskyblue;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4 px 14px blue;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: lightseagreen;
+  color: lightblue;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {scroll-behavior: auto;}
+  .reveal {opacity: 1; transform: none; transition: none;}
+
+}
+
+img {max-width: 100%; height: auto;}
+
+@media (max-width: 400px) {
+  section {padding: 4 rem 6%;}
+}
